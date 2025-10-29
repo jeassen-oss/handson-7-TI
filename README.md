@@ -9,3 +9,4 @@
 **public: Bisa diakses dari mana saja**
 **private: Hanya bisa diakses dalam class itu sendiri**
 **protected: Bisa diakses dalam package dan subclass**
+**default: Hanya bisa diakses dalam package yang sama**
